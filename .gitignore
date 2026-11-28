@@ -1,0 +1,24 @@
+
+# Maven build output
+target/
+
+# IntelliJ IDEA configuration
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Old Java compilation output
+out/
+*.class
+
+# Local database configuration
+.env
+database.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log

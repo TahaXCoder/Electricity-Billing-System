@@ -195,7 +195,7 @@ INSERT INTO Signup VALUES ('ADMIN001', 'admin', 'Administrator', 'admin123', 'Ad
 
 ### 3. Update Database Credentials
 
-Open `src/electricity/billing/system/database.java` and update the connection URL, username, and password to match your MySQL setup:
+Open `src/main/java/electricity` and update the connection URL, username, and password to match your MySQL setup:
 
 ```java
 connection = DriverManager.getConnection(
